@@ -1,0 +1,68 @@
+scoreboard:
+  title: "&6&l⚡ &e&lMY SERVER &6&l⚡"
+  lines:
+    - "&7▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬"
+    - ""
+    - "&ePlayer: &f%player_name%"
+    - "&eRank: &f%vault_rank%"
+    - "&ePing: &f%player_ping%ms"
+    - ""
+    - "&6Online: &f%server_online%"
+    - "&6TPS: &f%server_tps_1%"
+    - ""
+    - "&bBalance: &f$%vault_eco_balance_formatted%"
+    - "&bLevel: &f%player_level%"
+    - ""
+    - "&dWebsite: &fmyserver.net"
+    - "&dDiscord: &f/discord"
+    - ""
+    - "&7▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬"
+  update-interval: 20
+
+# Examples of different formatting styles:
+#
+# MiniMessage examples:
+# - "<gradient:red:blue>Gradient Text</gradient>"
+# - "<rainbow>Rainbow Text</rainbow>"
+# - "<color:red>Red Text</color>"
+# - "<bold><italic>Bold and Italic</italic></bold>"
+# - "<click:run_command:/help>Click me!</click>"
+# - "<hover:show_text:'Hover text'>Hover over me</hover>"
+#
+# Legacy color examples:
+# - "&c&lRed Bold"
+# - "&a&oGreen Italic"
+# - "&9&nBlue Underlined"
+# - "&6Gold &r&7Gray"
+#
+# Common PlaceholderAPI placeholders:
+# Player related:
+# - %player_name% - Player's name
+# - %player_displayname% - Player's display name
+# - %player_level% - Player's experience level
+# - %player_exp% - Player's experience points
+# - %player_health% - Player's health
+# - %player_food_level% - Player's hunger level
+# - %player_ping% - Player's ping
+# - %player_world% - Player's current world
+# - %player_x% - Player's X coordinate
+# - %player_y% - Player's Y coordinate
+# - %player_z% - Player's Z coordinate
+#
+# Server related:
+# - %server_name% - Server name
+# - %server_online% - Online players count
+# - %server_max_players% - Maximum players
+# - %server_tps% - Server TPS
+# - %server_tps_1% - Server TPS (1 minute average)
+# - %server_ram_used% - Used RAM
+# - %server_ram_free% - Free RAM
+#
+# Vault related (if Vault is installed):
+# - %vault_rank% - Player's primary group
+# - %vault_eco_balance% - Player's balance
+# - %vault_eco_balance_formatted% - Formatted balance
+#
+# Date/Time related:
+# - %server_time_HH:mm:ss% - Current time
+# - %server_time_dd/MM/yyyy% - Current date

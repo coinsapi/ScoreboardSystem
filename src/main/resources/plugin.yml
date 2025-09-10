@@ -1,0 +1,36 @@
+name: ScoreboardSystem
+version: '1.0'
+main: de.coinsapi.scoreboardSystem.ScoreboardSystem
+api-version: '1.21'
+authors: [ coinsapi ]
+description: Scoreboard System, that works with PlaceholderAPI
+depend:
+  - PlaceholderAPI
+
+commands:
+  scoreboard:
+    description: ScoreBoard main command
+    usage: /scoreboard <reload|toggle|help>
+    permission: scoreboard.use
+    aliases: [sb, board]
+
+permissions:
+  scoreboard.*:
+    description: All scoreboard permissions
+    default: false
+    children:
+      scoreboard.use: true
+      scoreboard.toggle: true
+      scoreboard.admin: true
+
+  scoreboard.use:
+    description: Basic scoreboard permission
+    default: true
+
+  scoreboard.toggle:
+    description: Permission to toggle scoreboard on/off
+    default: true
+
+  scoreboard.admin:
+    description: Permission to reload configuration
+    default: op
