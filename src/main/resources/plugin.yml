@@ -4,7 +4,7 @@ main: de.coinsapi.scoreboardSystem.ScoreboardSystem
 api-version: '1.21'
 authors: [ coinsapi ]
 description: Scoreboard System, that works with PlaceholderAPI
-depend:
+softdepend:
   - PlaceholderAPI
 
 commands:
